@@ -1,0 +1,53 @@
+{
+  "checkpoints": {
+    "0pct": {
+      "checkpoint": "checkpoint_000pct.zip",
+      "average_reward": 12.859206703947004,
+      "std_reward": 6.405189856333681,
+      "average_episode_length": 29.65,
+      "average_speed_mps": 21.854481255135962,
+      "collision_rate": 0.35,
+      "eval_episodes": 20
+    },
+    "25pct": {
+      "checkpoint": "checkpoint_025pct.zip",
+      "average_reward": 20.035824976470273,
+      "std_reward": 3.2109906327943927,
+      "average_episode_length": 40.0,
+      "average_speed_mps": 20.025763751306368,
+      "collision_rate": 0.0,
+      "eval_episodes": 20
+    },
+    "50pct": {
+      "checkpoint": "checkpoint_050pct.zip",
+      "average_reward": 20.035824976470273,
+      "std_reward": 3.2109906327943927,
+      "average_episode_length": 40.0,
+      "average_speed_mps": 20.025763751306368,
+      "collision_rate": 0.0,
+      "eval_episodes": 20
+    },
+    "75pct": {
+      "checkpoint": "checkpoint_075pct.zip",
+      "average_reward": 20.035824976470273,
+      "std_reward": 3.2109906327943927,
+      "average_episode_length": 40.0,
+      "average_speed_mps": 20.025763751306368,
+      "collision_rate": 0.0,
+      "eval_episodes": 20
+    },
+    "100pct": {
+      "checkpoint": "checkpoint_100pct.zip",
+      "average_reward": 23.792726654336334,
+      "std_reward": 1.1500506813108358,
+      "average_episode_length": 40.0,
+      "average_speed_mps": 20.300757134049757,
+      "collision_rate": 0.0,
+      "eval_episodes": 20
+    }
+  },
+  "average_reward": 23.792726654336334,
+  "average_episode_length": 40.0,
+  "average_speed_mps": 20.300757134049757,
+  "collision_rate": 0.0
+}
